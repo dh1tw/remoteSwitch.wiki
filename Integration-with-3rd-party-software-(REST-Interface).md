@@ -162,7 +162,7 @@ $ curl "localhost:7010/api/switch/80m%202el%20Array"
 
 This is useful if the switch allows several terminals to be set at the same time. In our example, both switches only allow one terminal per port to be active at any time. Let's activate terminals "Omni" on Port A of the 80m 2el Array. For clarity, we save the JSON request first into the file `port_req.json` and then write it into httpie.
 
-JSON Request (port_req.json)
+JSON Request (`port_req.json`)
 ```
 {"name": "A",
  "terminals": [{
@@ -179,6 +179,7 @@ HTTP/1.1 200 OK
 Content-Length: 0
 Content-Type: application/json; charset=UTF-8
 Date: Fri, 28 Jun 2019 15:01:37 GMT
+```
 
 ## Set / Get the state of a single terminal
 
