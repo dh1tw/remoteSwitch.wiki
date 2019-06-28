@@ -37,6 +37,7 @@ Calls with version number (using 1.0):
 $ curl localhost:7010/api/v1.0/switches
 ```
 
+# API Description
 ## Get a list of all available switches
 
 **Endpoint:** `/api/switches`
