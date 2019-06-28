@@ -186,7 +186,9 @@ Date: Fri, 28 Jun 2019 15:01:37 GMT
 **Endpoint:** `/api/switch/{switch name}/port/{port name}/terminal/{terminal name}`
 
 **Method:** GET, PUT
+
 Let's activate the "NA" terminal on the 80m 2el Array.
+
 ```
 curl -X PUT -d "{\"name\":\"NA\", \"state\":true}" "localhost:7010/api/switch/80m%202el%20Array/port/A/terminal/NA"
 ```
