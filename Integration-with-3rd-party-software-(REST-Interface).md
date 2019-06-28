@@ -19,6 +19,24 @@ let's assume you run the nats-server (previously gnatsd) on your local machine
 
 `$ ./remoteAudio web`
 
+## API versioning
+
+There are two ways to communicate with remoteSwitch's REST API. You can call the api with or without a version number. In case on version number is provided, the call will be redirected to the default api version. By today the result will be the same since only version 1.0 of the API is implemented, however this might change in the future when new functionality is added.
+
+### API versioning Example
+
+Call without version number
+
+```
+$ curl localhost:7010/api/switches
+```
+
+Calls with version number (using 1.0):
+
+```
+$ curl localhost:7010/api/v1.0/switches
+```
+
 ## Get a list of all available switches
 
 **Endpoint:** `/api/switches`
