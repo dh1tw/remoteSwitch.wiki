@@ -3,9 +3,9 @@ The remoteSwitch webserver provides a REST interface which can be used by third 
 ## Prerequesits
 1. NATS broker needs to be up & running
 
-let's assume you run the gnatsd on your local machine
+let's assume you run the nats-server (previously gnatsd) on your local machine
 
-`$ gnatsd`
+`$ nats-server`
 
 2. Start a remoteSwitch instance. For the sake of simplicity, we'll use a Dummy Switch as per default [configuration file](https://github.com/dh1tw/remoteSwitch/blob/master/.remoteSwitch.toml).
 
