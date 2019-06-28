@@ -1,4 +1,4 @@
-The remoteSwitch webserver provides a REST interface which can be used by third party applications to interact with all of remoteSwitch's devices. This page provides information about the associated REST endpoints and the JSON messages. As an example we will use [httpie](https://httpie.org/) and/or [CURL](https://en.wikipedia.org/wiki/CURL) to make the HTTP REST calls from the command line. For integrating remoteSwitch with your application you would make these HTTP calls with an HTTP library provided by your programing language.
+The remoteSwitch webserver provides a REST interface which can be used by third party applications to interact with all of remoteSwitch's devices. This page provides information about the associated REST endpoints and the JSON messages. As an example we will use [httpie](https://httpie.org/) or [CURL](https://en.wikipedia.org/wiki/CURL) to make the HTTP REST calls from the command line. For integrating remoteSwitch with your application you would make these HTTP calls with an HTTP library provided by your programing language.
 
 ## Prerequesits
 1. NATS broker needs to be up & running
